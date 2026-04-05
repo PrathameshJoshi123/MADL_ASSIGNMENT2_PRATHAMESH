@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Notes App</string>
+    <string name="notification_channel_name">Notes</string>
+    <string name="notification_channel_description">Note alerts and reminders</string>
+</resources>

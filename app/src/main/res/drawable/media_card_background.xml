@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Frosted Gallery: Dashed border in Muted Slate (#4A4A4A) -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/muted_slate"
+        android:dashWidth="6dp"
+        android:dashGap="4dp" />
+    <!-- 5% white tint frosted glass background -->
+    <solid android:color="@color/frosted_glass_bg" />
+    <!-- 16dp corner radius for Premium effect -->
+    <corners android:radius="16dp" />
+</shape>

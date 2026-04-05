@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lucent Obsidian Theme Colors -->
+    <!-- Background -->
+    <color name="obsidian_dark">#0F1115</color>
+    <color name="obsidian_charcoal">#1A1D24</color>
+    <color name="card_background">#1A1C20</color>
+    
+    <!-- Primary Accent -->
+    <color name="electric_emerald">#50C878</color>
+    <color name="emerald_teal_start">#50C878</color>
+    <color name="emerald_teal_end">#00B8A9</color>
+    <color name="deep_sea_green">#1B6B5F</color>
+    <color name="emerald_400">#4FD1C7</color>
+    <color name="emerald_600">#2D9B82</color>
+    <color name="emerald_700">#1F6E5F</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B3B8</color>
+    <color name="text_tertiary">#75787D</color>
+    <color name="text_dimmed">#606369</color>
+    
+    <!-- Frosted Gallery Colors -->
+    <color name="muted_slate">#4A4A4A</color>
+    <color name="frosted_glass_bg">#1A1D2408</color><!-- 5% white tint on obsidian -->
+    <color name="ghost_button_border">#FFFFFF</color>
+    <color name="ghost_button_border_dim">#B0B3B8</color>
+    
+    <!-- Category Chip Colors -->
+    <color name="chip_work">#5B8DEF</color><!-- Blue -->
+    <color name="chip_personal">#FF6B9D</color><!-- Pink/Coral -->
+    <color name="chip_college">#50C878</color><!-- Green (Emerald) -->
+    <color name="chip_ideas">#FFB84D</color><!-- Orange -->
+    <color name="chip_other">#9B8FBA</color><!-- Purple -->
+    
+    <!-- Delete/Actions -->
+    <color name="delete_red">#FF6B6B</color>
+    <color name="delete_red_transparent">#1AFF6B6B</color><!-- 10% opacity -->
+    <color name="error_red">#EF4444</color>
+    
+    <!-- Legacy -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
